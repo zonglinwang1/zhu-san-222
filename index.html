@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国政法大学竹三222寝室</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --card: #ffffff;
+    --blue: #0071e3;
+    --border: rgba(0,0,0,0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.47059;
+    font-weight: 400;
+    letter-spacing: -0.022em;
+    -webkit-font-smoothing: antialiased;
+  }
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(251,251,253,0.8);
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #1d1d1f;
+  }
+  header {
+    text-align: center;
+    padding: 92px 24px 64px;
+    background: #fff;
+  }
+  header .eyebrow {
+    font-size: 17px;
+    font-weight: 600;
+    color: #6e6e73;
+    margin-bottom: 6px;
+  }
+  header h1 {
+    font-size: clamp(40px, 6vw, 56px);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.07;
+    margin-bottom: 12px;
+  }
+  header p {
+    font-size: 21px;
+    color: #6e6e73;
+    max-width: 640px;
+    margin: 0 auto;
+    line-height: 1.38;
+  }
+  .tile-section {
+    padding: 12px 0 40px;
+    background: var(--bg);
+  }
+  .tiles {
+    max-width: 1024px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 0 22px;
+  }
+  .tile {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: #1d1d1f;
+    text-decoration: none;
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    background: linear-gradient(160deg, #f0f4f8 0%, #e8eef5 100%);
+  }
+  .tile:hover { transform: scale(1.015); }
+  .tile-content {
+    position: relative;
+    z-index: 1;
+    padding: 48px 40px 52px;
+    background: linear-gradient(to top, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.75) 60%, transparent 100%);
+  }
+  .tile h2 {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    margin-bottom: 6px;
+  }
+  .tile .sub {
+    font-size: 19px;
+    color: #6e6e73;
+    margin-bottom: 16px;
+    line-height: 1.38;
+  }
+  .cta {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 17px;
+    text-decoration: none;
+  }
+  .cta:hover { text-decoration: underline; }
+  .about {
+    text-align: center;
+    padding: 80px 24px 100px;
+    background: #fff;
+  }
+  .about h2 {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    margin-bottom: 12px;
+  }
+  .about p {
+    font-size: 21px;
+    color: #6e6e73;
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.38;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+    color: #6e6e73;
+    background: var(--bg);
+    border-top: 1px solid rgba(0,0,0,0.08);
+  }
+  @media (max-width: 734px) {
+    .tiles { grid-template-columns: 1fr; }
+    .tile { min-height: 420px; }
+    .tile h2 { font-size: 32px; }
+    header { padding: 64px 20px 48px; }
+  }
+</style>
+</head>
+<body>
+<nav class="nav">中国政法大学 · 竹三222寝室</nav>
+
+<header>
+  <div class="eyebrow">项目园地</div>
+  <h1>中国政法大学<br>竹三222寝室</h1>
+  <p>我们寝室做的各种小东西。<br>有用的、好玩的、没那么有用的，都在这里。</p>
+</header>
+
+<section class="tile-section">
+  <div class="tiles">
+    <a class="tile" href="wenshu.html" target="_blank">
+      <div class="tile-content">
+        <h2>文书检索</h2>
+        <p class="sub">完整的文书检索工具。<br>点击直接打开。</p>
+        <span class="cta">打开 ›</span>
+      </div>
+    </a>
+
+    <a class="tile" href="workbench.html" target="_blank">
+      <div class="tile-content">
+        <h2>案例研究工作台</h2>
+        <p class="sub">整理、对比与校对材料。<br>点击直接打开。</p>
+        <span class="cta">打开 ›</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="about">
+  <h2>关于这里</h2>
+  <p>竹三222寝室项目园地。我们会把做出来的各种东西放在这里，没有固定方向，想到什么就做什么。</p>
+</section>
+
+<footer>
+  中国政法大学竹三222寝室
+</footer>
+</body>
+</html>
